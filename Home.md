@@ -6,12 +6,12 @@ This feature heals and restores the saturation of a player after they sleep
 It can only be activated if it is night time or the player is able to get into bed
 ​
 ## Commands:
-HealAfterSleep - this command shows the menu
-HealAfterSleep reload - this command reloads the config.yml
+* HealAfterSleep - this command shows the menu
+* HealAfterSleep reload - this command reloads the config.yml
 
 ## Permissions:
-HAS.use - access to /HealAfterSleep command & the funtion works for the player
-HAS.reload - access to /HealAfterSleep reload command which reloads the config.yml file
+* HAS.use - access to /HealAfterSleep command & the funtion works for the player
+* HAS.reload - access to /HealAfterSleep reload command which reloads the config.yml file
 
 ## Note:
 - If a player is OP then they will have the functions of the plugin.
